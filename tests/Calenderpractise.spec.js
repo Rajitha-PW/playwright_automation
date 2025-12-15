@@ -4,7 +4,7 @@ test("Calender validations", async ({ page }) => {
 
     const monthNumber = "6";
     const date = "15";
-    const year = "2027";
+    const year = "2026";
 
     const expectedList = [monthNumber, date, year];
     const calender_dropdown = page.locator(".react-date-picker");
